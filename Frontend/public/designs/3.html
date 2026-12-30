@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design 3 - Soft pastel</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,sans-serif;color:#2d2640;background:#faf8ff}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1240px;margin:auto;padding:0 28px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{font-size:26px;font-weight:700}.logo b{color:#7c5cff}
+.links{display:flex;gap:6px;background:#fff;border-radius:40px;padding:6px;box-shadow:0 4px 20px rgba(124,92,255,.08)}
+.links span{padding:9px 20px;border-radius:30px;font-size:14px;color:#6b6480}.links .on{background:#2d2640;color:#fff}
+.ic{display:flex;gap:10px}.ic span{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 20px rgba(124,92,255,.08);position:relative;font-size:16px}
+.ic i{position:absolute;top:-2px;right:-2px;background:#7c5cff;color:#fff;font-style:normal;font-size:10px;border-radius:10px;padding:1px 6px}
+.hero{background:#e9e2ff;border-radius:36px;display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden;position:relative;min-height:520px}
+.hero .t{padding:70px 0 60px 64px}
+.chip{display:inline-flex;gap:8px;align-items:center;background:#fff;border-radius:30px;padding:7px 16px;font-size:13px;color:#7c5cff;font-weight:500}
+.hero h1{font-size:64px;line-height:1.02;font-weight:700;margin:22px 0}.hero h1 em{font-style:normal;color:#7c5cff}
+.hero p{color:#6b6480;font-size:17px;max-width:420px;line-height:1.6}
+.row{display:flex;gap:12px;margin-top:30px}
+.btn{background:#2d2640;color:#fff;border-radius:40px;padding:15px 30px;font-weight:500;font-size:15px}
+.btn.l{background:#fff;color:#2d2640}
+.stats{display:flex;gap:36px;margin-top:44px}.stats b{font-size:26px;display:block}.stats span{font-size:13px;color:#6b6480}
+.hero .im{position:relative}
+.float{position:absolute;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 10px 30px rgba(45,38,64,.12);font-size:13px;display:flex;gap:10px;align-items:center}
+.float .th{width:42px;height:42px;border-radius:12px;overflow:hidden}
+.float b{display:block;font-size:14px}
+h2{font-size:36px;font-weight:600}
+.sh{display:flex;justify-content:space-between;align-items:end;margin:70px 0 28px}
+.sh p{color:#6b6480;margin-top:6px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cat{border-radius:30px;padding:28px;height:340px;position:relative;overflow:hidden}
+.cat b{font-size:26px;font-weight:600;position:relative;z-index:2}
+.cat span{display:block;font-size:14px;color:#6b6480;position:relative;z-index:2}
+.cat .im{position:absolute;right:-20px;bottom:-20px;width:72%;height:78%;border-radius:24px;overflow:hidden}
+.cat .go{position:absolute;left:28px;bottom:28px;width:48px;height:48px;border-radius:50%;background:#2d2640;color:#fff;display:grid;place-items:center;font-size:18px;z-index:2}
+.pills{display:flex;gap:10px}.pills span{padding:10px 20px;border-radius:30px;background:#fff;font-size:14px;color:#6b6480}.pills .on{background:#7c5cff;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.p{background:#fff;border-radius:26px;padding:12px;box-shadow:0 6px 24px rgba(124,92,255,.06)}
+.p .ph{height:260px;border-radius:20px;overflow:hidden;position:relative;background:#f1edff}
+.p .hrt{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.p .b{padding:14px 8px 6px}.p .c{font-size:12px;color:#7c5cff;font-weight:500}.p .n{font-size:17px;font-weight:500;margin:4px 0 12px}
+.p .r{display:flex;justify-content:space-between;align-items:center}.p .r b{font-size:20px}
+.p .r i{font-style:normal;background:#2d2640;color:#fff;border-radius:30px;padding:9px 16px;font-size:13px}
+.sell{margin-top:70px;background:#2d2640;color:#fff;border-radius:36px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.sell .t{padding:64px}.sell p{color:#bdb6d1;margin:16px 0 28px;line-height:1.6}
+.sell .btn{background:#7c5cff}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rc{background:#fff;border-radius:26px;padding:28px}.rc .s{color:#f5a623}.rc p{margin:14px 0 18px;color:#4a4360;line-height:1.6}
+.who{display:flex;gap:12px;align-items:center}.who .a{width:42px;height:42px;border-radius:50%;overflow:hidden}.who span{font-size:12px;color:#6b6480;display:block}
+footer{margin-top:80px;background:#fff;border-radius:36px 36px 0 0;padding:56px 0 28px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;font-size:14px;color:#6b6480}
+.fg b{color:#2d2640;display:block;margin-bottom:12px}.fg span{display:block;margin-bottom:8px}
+.cp{text-align:center;font-size:13px;color:#9a93ad;margin-top:36px}
+</style></head><body>
+<div class="wrap">
+<nav><div class="logo">Li<b>Flow</b></div><div class="links"><span class="on">Home</span><span>Products</span><span>About</span><span>Contact</span></div><div class="ic"><span>🔍</span><span>👤</span><span>🛍<i>2</i></span></div></nav>
+<div class="hero"><div class="t"><span class="chip">✨ New season is here</span><h1>Wear your <em>style</em>, own your look</h1><p>Fashion for men and women, plus the latest electronics — all from trusted sellers.</p><div class="row"><a class="btn">Shop now →</a><a class="btn l">Post a product</a></div><div class="stats"><div><b>70+</b><span>Products</span></div><div><b>25+</b><span>Sellers</span></div><div><b>4.8★</b><span>Avg rating</span></div></div></div>
+<div class="im"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900&q=75&auto=format&fit=crop" alt="">
+<div class="float" style="left:-40px;top:90px"><div class="th"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=120&q=70&auto=format&fit=crop" alt=""></div><div><b>Summer dress</b>$45.00</div></div>
+<div class="float" style="right:30px;bottom:50px"><div class="th"><img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=120&q=70&auto=format&fit=crop" alt=""></div><div><b>Smart watch</b>$149.00</div></div>
+</div></div>
+<div class="sh"><div><h2>Shop by category</h2><p>Three collections, one store.</p></div></div>
+<div class="cats">
+<div class="cat" style="background:#ffe4ef"><b>Women</b><span>24 products</span><div class="im"><img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=600&q=75&auto=format&fit=crop" alt=""></div><span class="go">→</span></div>
+<div class="cat" style="background:#dff3ff"><b>Men</b><span>18 products</span><div class="im"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=75&auto=format&fit=crop" alt=""></div><span class="go">→</span></div>
+<div class="cat" style="background:#fff3d6"><b>Electronics</b><span>31 products</span><div class="im"><img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600&q=75&auto=format&fit=crop" alt=""></div><span class="go">→</span></div>
+</div>
+<div class="sh"><div><h2>Trending now</h2><p>What everyone's adding to cart this week.</p></div><div class="pills"><span class="on">All</span><span>Women</span><span>Men</span><span>Electronics</span></div></div>
+<div class="grid">
+<div class="p"><div class="ph"><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500&q=75&auto=format&fit=crop" alt=""><span class="hrt">♡</span></div><div class="b"><div class="c">Women</div><div class="n">Relaxed joggers</div><div class="r"><b>$40</b><i>Add to cart</i></div></div></div>
+<div class="p"><div class="ph"><img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&q=75&auto=format&fit=crop" alt=""><span class="hrt">♡</span></div><div class="b"><div class="c">Men</div><div class="n">Leather jacket</div><div class="r"><b>$120</b><i>Add to cart</i></div></div></div>
+<div class="p"><div class="ph"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=75&auto=format&fit=crop" alt=""><span class="hrt">♡</span></div><div class="b"><div class="c">Electronics</div><div class="n">Wireless headphones</div><div class="r"><b>$89</b><i>Add to cart</i></div></div></div>
+<div class="p"><div class="ph"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&q=75&auto=format&fit=crop" alt=""><span class="hrt">♡</span></div><div class="b"><div class="c">Electronics</div><div class="n">Smartphone X</div><div class="r"><b>$200</b><i>Add to cart</i></div></div></div>
+</div>
+<div class="sell"><div class="t"><span class="chip">Sell on LiFlow</span><h2 style="margin-top:18px">Turn your items into cash</h2><p>Post a product in a minute. We review it and put it in front of shoppers.</p><a class="btn">Post a product →</a></div><div><img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=900&q=75&auto=format&fit=crop" alt=""></div></div>
+<div class="sh"><div><h2>What shoppers say</h2></div></div>
+<div class="rev">
+<div class="rc"><div class="s">★★★★★</div><p>Ordered a dress and it arrived exactly as shown. Tracking my order in the panel was easy.</p><div class="who"><div class="a"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=100&q=70&auto=format&fit=crop" alt=""></div><div><b>Ayesha K.</b><span>Women's clothing</span></div></div></div>
+<div class="rc"><div class="s">★★★★★</div><p>Sold my old headphones here in two days. The approval was quick and simple.</p><div class="who"><div class="a"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=70&auto=format&fit=crop" alt=""></div><div><b>Hamza R.</b><span>Seller</span></div></div></div>
+<div class="rc"><div class="s">★★★★☆</div><p>Good prices on electronics. Cancelled one order before dispatch with no hassle.</p><div class="who"><div class="a"><img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=100&q=70&auto=format&fit=crop" alt=""></div><div><b>Bilal A.</b><span>Electronics</span></div></div></div>
+</div>
+</div>
+<footer><div class="wrap"><div class="fg"><div><div class="logo" style="margin-bottom:12px">Li<b>Flow</b></div><span>Affordable prices and quality products from trusted sellers.</span></div><div><b>Shop</b><span>Women</span><span>Men</span><span>Electronics</span></div><div><b>Account</b><span>My orders</span><span>My products</span><span>Profile</span></div><div><b>Contact</b><span>+92 315 8915792</span><span>Instagram · Facebook</span></div></div><div class="cp">© 2026 LiFlow. All rights reserved.</div></div></footer>
+</body></html>

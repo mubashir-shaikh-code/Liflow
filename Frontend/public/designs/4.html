@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design 4 - Dark premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Manrope,sans-serif;color:#f4f4f5;background:#0b0b0d}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1280px;margin:auto;padding:0 32px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #1f1f23}
+.logo{font-size:24px;font-weight:800;letter-spacing:-.5px}.logo b{color:#c8f169}
+.links{display:flex;gap:32px;font-size:14px;color:#a1a1aa}.links .on{color:#fff}
+.r{display:flex;gap:12px;align-items:center}
+.srch{background:#17171a;border:1px solid #26262b;border-radius:12px;padding:10px 16px;font-size:13px;color:#71717a;width:240px}
+.ib{width:42px;height:42px;border-radius:12px;border:1px solid #26262b;display:grid;place-items:center;position:relative}
+.ib i{position:absolute;top:-6px;right:-6px;background:#c8f169;color:#0b0b0d;font-style:normal;font-size:10px;font-weight:700;border-radius:10px;padding:1px 6px}
+.btn{display:inline-block;background:#c8f169;color:#0b0b0d;font-weight:700;border-radius:12px;padding:14px 26px;font-size:14px}
+.btn.o{background:transparent;color:#fff;border:1px solid #3a3a40}
+.bento{display:grid;grid-template-columns:1.6fr 1fr 1fr;grid-template-rows:300px 260px;gap:16px;margin-top:28px}
+.tile{border-radius:24px;overflow:hidden;position:relative;background:#17171a;border:1px solid #1f1f23}
+.tile .t{position:absolute;left:28px;bottom:26px;z-index:2}
+.tile:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.75),transparent 60%)}
+.big{grid-row:span 2}
+.big .t{left:40px;bottom:40px;max-width:480px}
+.kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#c8f169;font-weight:600}
+h1{font-size:58px;line-height:1.02;font-weight:800;letter-spacing:-1.5px;margin:14px 0 14px}
+.big p{color:#c4c4cc;margin-bottom:26px;font-size:16px}
+.tile b{display:block;font-size:24px;font-weight:700;margin-top:6px}
+.tile u{font-size:13px;color:#c4c4cc}
+.wide{grid-column:span 2}
+.marq{display:flex;justify-content:space-between;padding:30px 0;border-bottom:1px solid #1f1f23;margin-top:30px;color:#71717a;font-size:14px}
+.marq b{color:#fff;display:block;font-size:15px}
+.sh{display:flex;justify-content:space-between;align-items:end;margin:60px 0 26px}
+h2{font-size:34px;font-weight:800;letter-spacing:-.8px}
+.tabs{display:flex;gap:8px;background:#17171a;border:1px solid #26262b;border-radius:14px;padding:5px}
+.tabs span{padding:8px 16px;border-radius:10px;font-size:13px;color:#a1a1aa}.tabs .on{background:#fff;color:#0b0b0d;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.p{background:#131316;border:1px solid #1f1f23;border-radius:22px;overflow:hidden}
+.p .ph{height:270px;position:relative;background:#1c1c20}
+.p .tg{position:absolute;top:14px;left:14px;background:#c8f169;color:#0b0b0d;font-size:11px;font-weight:700;border-radius:8px;padding:4px 10px}
+.p .b{padding:18px}.p .c{font-size:12px;color:#71717a}.p .n{font-size:16px;font-weight:600;margin:4px 0 14px}
+.p .row{display:flex;justify-content:space-between;align-items:center}.p .row b{font-size:20px}
+.p .row i{font-style:normal;width:40px;height:40px;border-radius:12px;background:#fff;color:#0b0b0d;display:grid;place-items:center;font-weight:700}
+.cta{margin-top:70px;border-radius:28px;background:#c8f169;color:#0b0b0d;display:grid;grid-template-columns:1.2fr 1fr;overflow:hidden}
+.cta .t{padding:60px}.cta p{margin:14px 0 26px;font-size:16px;max-width:420px}
+.cta .btn{background:#0b0b0d;color:#fff}
+footer{margin-top:80px;border-top:1px solid #1f1f23;padding:50px 0 26px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;font-size:14px;color:#8a8a93}
+.fg b{color:#fff;display:block;margin-bottom:12px}.fg span{display:block;margin-bottom:8px}
+.cp{font-size:12px;color:#5a5a62;margin-top:40px}
+</style></head><body>
+<div class="wrap">
+<nav><div class="logo">Li<b>Flow</b></div><div class="links"><span class="on">Home</span><span>Products</span><span>About</span><span>Contact</span></div><div class="r"><div class="srch">🔍 Search products…</div><div class="ib">🛒<i>2</i></div><a class="btn" style="padding:11px 20px">Sign in</a></div></nav>
+<div class="bento">
+<div class="tile big"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=1100&q=75&auto=format&fit=crop" alt=""><div class="t"><span class="kicker">New season 2026</span><h1>Style and tech, in one place.</h1><p>Men's and women's fashion plus the latest gadgets from verified sellers.</p><a class="btn">Shop now</a> <a class="btn o">Post a product</a></div></div>
+<div class="tile"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=75&auto=format&fit=crop" alt=""><div class="t"><span class="kicker">24 products</span><b>Women</b><u>Explore →</u></div></div>
+<div class="tile"><img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&q=75&auto=format&fit=crop" alt=""><div class="t"><span class="kicker">18 products</span><b>Men</b><u>Explore →</u></div></div>
+<div class="tile wide"><img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=1000&q=75&auto=format&fit=crop" alt=""><div class="t"><span class="kicker">31 products</span><b>Electronics</b><u>Explore →</u></div></div>
+</div>
+<div class="marq"><div><b>Free delivery</b>Orders over $50</div><div><b>Verified sellers</b>Every item reviewed</div><div><b>Easy cancel</b>Before dispatch</div><div><b>Secure checkout</b>Safe and private</div></div>
+<div class="sh"><h2>Trending this week</h2><div class="tabs"><span class="on">All</span><span>Women</span><span>Men</span><span>Electronics</span></div></div>
+<div class="grid">
+<div class="p"><div class="ph"><span class="tg">NEW</span><img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="c">Electronics</div><div class="n">Smart watch S2</div><div class="row"><b>$149</b><i>+</i></div></div></div>
+<div class="p"><div class="ph"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="c">Men</div><div class="n">Overshirt jacket</div><div class="row"><b>$65</b><i>+</i></div></div></div>
+<div class="p"><div class="ph"><span class="tg">HOT</span><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="c">Women</div><div class="n">Wool coat</div><div class="row"><b>$78</b><i>+</i></div></div></div>
+<div class="p"><div class="ph"><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="c">Electronics</div><div class="n">Studio headphones</div><div class="row"><b>$89</b><i>+</i></div></div></div>
+</div>
+<div class="cta"><div class="t"><span class="kicker" style="color:#0b0b0d">Sell on LiFlow</span><h2 style="margin-top:12px;font-size:40px">Got something to sell?</h2><p>Post it in a minute. Our team reviews every product before it goes live.</p><a class="btn">Post a product →</a></div><div><img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=900&q=75&auto=format&fit=crop" alt=""></div></div>
+<footer><div class="fg"><div><div class="logo" style="margin-bottom:12px">Li<b>Flow</b></div><span>Affordable prices and quality products from trusted sellers.</span></div><div><b>Shop</b><span>Women</span><span>Men</span><span>Electronics</span></div><div><b>Account</b><span>My orders</span><span>My products</span><span>Profile</span></div><div><b>Contact</b><span>+92 315 8915792</span><span>Instagram · Facebook</span></div></div><div class="cp">© 2026 LiFlow. All rights reserved.</div></footer>
+</div>
+</body></html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design 1 - Editorial fashion</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;color:#111;background:#fff}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.top{background:#111;color:#fff;text-align:center;font-size:12px;letter-spacing:1px;padding:9px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 56px;border-bottom:1px solid #eee}
+.logo{font-family:'Playfair Display';font-size:28px;font-weight:700;letter-spacing:2px}
+.links{display:flex;gap:34px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.icons{display:flex;gap:22px;font-size:13px;align-items:center}
+.icons span{position:relative}.icons i{position:absolute;top:-8px;right:-12px;background:#111;color:#fff;font-style:normal;font-size:10px;border-radius:9px;padding:1px 5px}
+.hero{position:relative;height:640px}
+.hero .txt{position:absolute;left:8%;top:50%;transform:translateY(-50%);color:#fff;max-width:520px}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,0) 65%)}
+.hero .txt{z-index:2}
+.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:'Playfair Display';font-size:68px;line-height:1.02;font-weight:600}
+.hero p{margin:20px 0 30px;font-size:17px;opacity:.9}
+.btn{display:inline-block;padding:15px 34px;font-size:13px;letter-spacing:2px;text-transform:uppercase;background:#fff;color:#111;font-weight:600}
+.btn.dark{background:#111;color:#fff}
+section{padding:80px 56px}
+.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px}
+h2{font-family:'Playfair Display';font-size:40px;font-weight:600}
+.head a{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;border-bottom:1px solid #111;padding-bottom:3px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cat{position:relative;height:520px;overflow:hidden}
+.cat img{transition:transform .6s}.cat:hover img{transform:scale(1.05)}
+.cat .lab{position:absolute;left:0;right:0;bottom:0;padding:30px;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent)}
+.cat .lab b{font-family:'Playfair Display';font-size:30px;font-weight:600;display:block}
+.cat .lab span{font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.tabs{display:flex;gap:28px;justify-content:center;margin-bottom:40px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#888}
+.tabs .on{color:#111;border-bottom:2px solid #111;padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.p .ph{height:380px;background:#f3f1ee;position:relative;overflow:hidden}
+.p .ph .q{position:absolute;left:12px;right:12px;bottom:12px;background:#fff;text-align:center;padding:12px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;opacity:0;transform:translateY(10px);transition:.3s}
+.p:hover .q{opacity:1;transform:none}
+.p .tag{position:absolute;top:12px;left:12px;background:#fff;font-size:11px;padding:4px 10px;letter-spacing:1px;text-transform:uppercase}
+.p .c{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#888;margin-top:16px}
+.p .n{font-size:16px;margin:6px 0}.p .pr{font-weight:600}
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:560px;padding:0}
+.split .t{background:#efeae4;display:flex;flex-direction:column;justify-content:center;padding:80px}
+.split .t p{margin:18px 0 30px;color:#555;line-height:1.7;max-width:420px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #eee;border-bottom:1px solid #eee;padding:40px 56px;gap:20px;text-align:center}
+.feat b{display:block;font-size:14px;margin-bottom:4px}.feat span{font-size:13px;color:#777}
+.news{text-align:center;background:#111;color:#fff}
+.news p{color:#aaa;margin:12px 0 28px}
+.news form{display:flex;max-width:480px;margin:auto}
+.news input{flex:1;padding:16px;border:1px solid #444;background:transparent;color:#fff;font-size:14px}
+footer{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding:60px 56px;font-size:14px;color:#555}
+footer b{display:block;color:#111;margin-bottom:14px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+footer div span{display:block;margin-bottom:9px}
+.copy{text-align:center;font-size:12px;color:#999;padding:20px;border-top:1px solid #eee}
+</style></head><body>
+<div class="top">FREE SHIPPING ON ORDERS OVER $50 · NEW ARRIVALS EVERY WEEK</div>
+<nav><div class="links"><a>Home</a><a>Shop</a><a>About</a><a>Contact</a></div><div class="logo">LIFLOW</div><div class="icons"><span>Search</span><span>Account</span><span>Cart<i>2</i></span></div></nav>
+<div class="hero"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1800&q=75&auto=format&fit=crop" alt=""><div class="txt"><div class="eyebrow">New season collection</div><h1>Find your style. Shop with ease.</h1><p>Fashion and electronics from trusted sellers, all in one place.</p><a class="btn">Shop now</a></div></div>
+<section><div class="head"><h2>Shop by category</h2><a>View all</a></div>
+<div class="cats">
+<div class="cat"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=75&auto=format&fit=crop" alt=""><div class="lab"><b>Women</b><span>Clothing · 24 items</span></div></div>
+<div class="cat"><img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=800&q=75&auto=format&fit=crop" alt=""><div class="lab"><b>Men</b><span>Clothing · 18 items</span></div></div>
+<div class="cat"><img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&q=75&auto=format&fit=crop" alt=""><div class="lab"><b>Electronics</b><span>Gadgets · 31 items</span></div></div>
+</div></section>
+<section style="padding-top:0"><div class="head" style="justify-content:center"><h2>New arrivals</h2></div>
+<div class="tabs"><span class="on">All</span><span>Women</span><span>Men</span><span>Electronics</span></div>
+<div class="grid">
+<div class="p"><div class="ph"><span class="tag">New</span><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&q=75&auto=format&fit=crop" alt=""><div class="q">Add to cart</div></div><div class="c">Women</div><div class="n">Floral summer dress</div><div class="pr">$45.00</div></div>
+<div class="p"><div class="ph"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=75&auto=format&fit=crop" alt=""><div class="q">Add to cart</div></div><div class="c">Men</div><div class="n">Essential cotton tee</div><div class="pr">$19.00</div></div>
+<div class="p"><div class="ph"><span class="tag">Hot</span><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=75&auto=format&fit=crop" alt=""><div class="q">Add to cart</div></div><div class="c">Electronics</div><div class="n">Wireless headphones</div><div class="pr">$89.00</div></div>
+<div class="p"><div class="ph"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=75&auto=format&fit=crop" alt=""><div class="q">Add to cart</div></div><div class="c">Electronics</div><div class="n">Classic smart watch</div><div class="pr">$149.00</div></div>
+</div></section>
+<section class="split"><div class="t"><div class="eyebrow" style="color:#888">Sell on LiFlow</div><h2>Have something to sell?</h2><p>Post your product in a minute. Our team reviews it and puts it live for thousands of shoppers.</p><a class="btn dark" style="align-self:start">Post a product</a></div><div><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000&q=75&auto=format&fit=crop" alt=""></div></section>
+<div class="feat"><div><b>Free shipping</b><span>On orders over $50</span></div><div><b>Easy returns</b><span>Cancel anytime before dispatch</span></div><div><b>Verified sellers</b><span>Every product is reviewed</span></div><div><b>Secure checkout</b><span>Your data stays safe</span></div></div>
+<section class="news"><h2>Join the list</h2><p>New arrivals and offers, straight to your inbox.</p><form><input placeholder="Your email address"><a class="btn">Subscribe</a></form></section>
+<footer><div><div class="logo" style="margin-bottom:14px">LIFLOW</div><span>Affordable prices and quality products from trusted sellers.</span></div><div><b>Shop</b><span>Women</span><span>Men</span><span>Electronics</span></div><div><b>Help</b><span>Contact</span><span>About</span><span>My orders</span></div><div><b>Follow</b><span>Facebook</span><span>Instagram</span><span>WhatsApp</span></div></footer>
+<div class="copy">© 2026 LiFlow. All rights reserved.</div>
+</body></html>

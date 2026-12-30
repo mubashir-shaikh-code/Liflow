@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design 5 - Marketplace</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;color:#1e293b;background:#f1f5f9}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1280px;margin:auto;padding:0 24px}
+.top{background:#fff;font-size:12px;color:#64748b;border-bottom:1px solid #e2e8f0}.top .wrap{display:flex;justify-content:space-between;padding:8px 24px}
+header{background:#2563eb;color:#fff}
+.hr{display:flex;align-items:center;gap:28px;padding:18px 0}
+.logo{font-size:26px;font-weight:800;letter-spacing:-.6px}.logo b{color:#fbbf24}
+.search{flex:1;display:flex;background:#fff;border-radius:10px;overflow:hidden}
+.search input{flex:1;border:none;padding:13px 18px;font:14px Inter;outline:none}
+.search button{background:#fbbf24;border:none;padding:0 26px;font:600 14px Inter;color:#1e293b}
+.hi{display:flex;gap:24px;font-size:13px;align-items:center}
+.hi div{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative}
+.hi i{position:absolute;top:-6px;right:-8px;background:#fbbf24;color:#1e293b;font-style:normal;font-size:10px;font-weight:700;border-radius:10px;padding:1px 5px}
+.post{background:#fff;color:#2563eb;font-weight:700;border-radius:10px;padding:10px 16px;font-size:13px}
+.main{display:grid;grid-template-columns:240px 1fr 260px;gap:16px;margin-top:16px}
+.side{background:#fff;border-radius:14px;padding:10px}
+.side h4{font-size:13px;color:#64748b;padding:10px 12px;font-weight:600}
+.si{display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;font-size:14px;font-weight:500}
+.si .th{width:38px;height:38px;border-radius:10px;overflow:hidden;flex-shrink:0}
+.si small{display:block;font-size:12px;color:#94a3b8;font-weight:400}
+.si.on{background:#eff6ff;color:#2563eb}
+.si span:last-child{margin-left:auto;color:#cbd5e1}
+.slide{border-radius:14px;overflow:hidden;position:relative;height:360px}
+.slide:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,23,42,.75),transparent 70%)}
+.slide .t{position:absolute;left:44px;top:50%;transform:translateY(-50%);color:#fff;z-index:2;max-width:400px}
+.slide small{background:#fbbf24;color:#1e293b;font-weight:700;font-size:12px;border-radius:6px;padding:4px 10px}
+.slide h1{font-size:44px;line-height:1.08;font-weight:800;margin:16px 0}
+.btn{display:inline-block;background:#2563eb;color:#fff;font-weight:600;border-radius:10px;padding:13px 26px;font-size:14px}
+.dots{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:2}.dots i{width:8px;height:8px;border-radius:8px;background:rgba(255,255,255,.5)}.dots i:first-child{background:#fff;width:22px}
+.rcol{display:grid;grid-template-rows:auto 1fr 1fr;gap:16px;height:360px}
+.user{background:#fff;border-radius:14px;padding:18px;text-align:center}
+.user .av{width:52px;height:52px;border-radius:50%;background:#eff6ff;margin:0 auto 8px;display:grid;place-items:center;font-size:22px}
+.user p{font-size:13px;color:#64748b;margin-bottom:12px}
+.user .row{display:flex;gap:8px}.user .row a{flex:1;border-radius:8px;padding:9px;font-size:13px;font-weight:600}
+.promo{border-radius:14px;overflow:hidden;position:relative}
+.promo .t{position:absolute;left:16px;bottom:14px;color:#fff;z-index:2;font-weight:700}
+.promo:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 60%)}
+.box{background:#fff;border-radius:14px;padding:22px;margin-top:16px}
+.bh{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.bh h2{font-size:20px;font-weight:700}
+.bh .tm{display:flex;gap:5px;align-items:center;font-size:13px;color:#64748b}.bh .tm b{background:#ef4444;color:#fff;border-radius:6px;padding:4px 7px;font-size:13px}
+.bh a{margin-left:auto;color:#2563eb;font-weight:600;font-size:14px;border:1px solid #2563eb;border-radius:8px;padding:7px 14px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.p{border-radius:12px;overflow:hidden;border:1px solid #eef2f6;transition:.2s}
+.p:hover{box-shadow:0 8px 24px rgba(15,23,42,.1)}
+.p .ph{height:170px;background:#f8fafc;position:relative}
+.p .ds{position:absolute;top:8px;left:8px;background:#ef4444;color:#fff;font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px}
+.p .b{padding:10px 12px 14px}.p .n{font-size:13px;line-height:1.4;height:36px;overflow:hidden}
+.p .pr{color:#2563eb;font-weight:800;font-size:17px;margin-top:6px}.p s{color:#94a3b8;font-size:12px;margin-left:4px;font-weight:400}
+.p .st{font-size:12px;color:#f59e0b;margin-top:4px}.p .st span{color:#94a3b8}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.cat{background:#fff;border-radius:14px;padding:20px;display:flex;gap:16px;align-items:center}
+.cat .ims{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:150px;flex-shrink:0}.cat .ims div{height:72px;border-radius:10px;overflow:hidden}
+.cat b{font-size:18px;display:block}.cat span{font-size:13px;color:#64748b;display:block;margin:4px 0 12px}
+.cat u{font-size:13px;color:#2563eb;font-weight:600;text-decoration:none}
+footer{background:#0f172a;color:#94a3b8;margin-top:40px;padding:48px 0 24px;font-size:14px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
+.fg b{color:#fff;display:block;margin-bottom:12px}.fg span{display:block;margin-bottom:8px}
+.cp{text-align:center;border-top:1px solid #1e293b;margin-top:34px;padding-top:18px;font-size:12px}
+</style></head><body>
+<div class="top"><div class="wrap"><span>Welcome to LiFlow — buy and sell with confidence</span><span>Help · Track order · Sell on LiFlow</span></div></div>
+<header><div class="wrap"><div class="hr"><div class="logo">Li<b>Flow</b></div><div class="search"><input placeholder="Search in LiFlow"><button>🔍 Search</button></div><div class="hi"><div>👤<span>Account</span></div><div>🛒<i>2</i><span>Cart</span></div><a class="post">＋ Post a product</a></div></div></div></header>
+<div class="wrap">
+<div class="main">
+<div class="side"><h4>Categories</h4>
+<div class="si on"><div class="th"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=100&q=70&auto=format&fit=crop" alt=""></div><div>Electronics<small>31 products</small></div><span>›</span></div>
+<div class="si"><div class="th"><img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=100&q=70&auto=format&fit=crop" alt=""></div><div>Men's clothing<small>18 products</small></div><span>›</span></div>
+<div class="si"><div class="th"><img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=100&q=70&auto=format&fit=crop" alt=""></div><div>Women's clothing<small>24 products</small></div><span>›</span></div>
+<h4 style="margin-top:8px">Quick links</h4>
+<div class="si">📦 My orders</div><div class="si">🏷 My products</div><div class="si">ℹ About</div><div class="si">✉ Contact</div>
+</div>
+<div class="slide"><img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1200&q=75&auto=format&fit=crop" onerror="this.src='https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=75&auto=format&fit=crop'" alt=""><div class="t"><small>MEGA SALE</small><h1>Up to 40% off on top brands</h1><a class="btn">Shop now</a></div><div class="dots"><i></i><i></i><i></i><i></i></div></div>
+<div class="rcol">
+<div class="user"><div class="av">👋</div><p>Sign in for the best experience</p><div class="row"><a style="background:#2563eb;color:#fff">Sign in</a><a style="background:#eff6ff;color:#2563eb">Register</a></div></div>
+<div class="promo"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=75&auto=format&fit=crop" alt=""><div class="t">Headphones from $49</div></div>
+<div class="promo"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500&q=75&auto=format&fit=crop" alt=""><div class="t">New women's styles</div></div>
+</div></div>
+<div class="box"><div class="bh"><h2>⚡ Flash sale</h2><div class="tm">Ends in <b>08</b>:<b>42</b>:<b>17</b></div><a>Shop all</a></div>
+<div class="grid">
+<div class="p"><div class="ph"><span class="ds">-25%</span><img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="n">Smart watch S2 with heart rate monitor</div><div class="pr">$112<s>$149</s></div><div class="st">★★★★★ <span>(48)</span></div></div></div>
+<div class="p"><div class="ph"><span class="ds">-30%</span><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="n">Women's relaxed fit joggers</div><div class="pr">$28<s>$40</s></div><div class="st">★★★★☆ <span>(21)</span></div></div></div>
+<div class="p"><div class="ph"><span class="ds">-20%</span><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="n">Studio wireless headphones</div><div class="pr">$71<s>$89</s></div><div class="st">★★★★★ <span>(63)</span></div></div></div>
+<div class="p"><div class="ph"><span class="ds">-15%</span><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="n">Men's slim fit denim jeans</div><div class="pr">$42<s>$49</s></div><div class="st">★★★★☆ <span>(17)</span></div></div></div>
+<div class="p"><div class="ph"><span class="ds">-10%</span><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="n">Ultrabook 14" laptop, 16GB RAM</div><div class="pr">$809<s>$899</s></div><div class="st">★★★★★ <span>(12)</span></div></div></div>
+<div class="p"><div class="ph"><span class="ds">-35%</span><img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&q=75&auto=format&fit=crop" alt=""></div><div class="b"><div class="n">Men's leather biker jacket</div><div class="pr">$78<s>$120</s></div><div class="st">★★★★★ <span>(9)</span></div></div></div>
+</div></div>
+<div class="cats">
+<div class="cat"><div class="ims"><div><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=200&q=70&auto=format&fit=crop" alt=""></div></div><div><b>Electronics</b><span>Phones, audio, watches</span><u>Shop now →</u></div></div>
+<div class="cat"><div class="ims"><div><img src="https://images.unsplash.com/photo-1564584217132-2271feaeb3c5?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=200&q=70&auto=format&fit=crop" alt=""></div></div><div><b>Men's clothing</b><span>Tees, jeans, jackets</span><u>Shop now →</u></div></div>
+<div class="cat"><div class="ims"><div><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=200&q=70&auto=format&fit=crop" alt=""></div><div><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=200&q=70&auto=format&fit=crop" alt=""></div></div><div><b>Women's clothing</b><span>Dresses, blouses, more</span><u>Shop now →</u></div></div>
+</div>
+</div>
+<footer><div class="wrap"><div class="fg"><div><div class="logo" style="color:#fff;margin-bottom:12px">Li<b>Flow</b></div><span>Affordable prices and quality products from trusted sellers.</span></div><div><b>Shop</b><span>Electronics</span><span>Men</span><span>Women</span></div><div><b>Account</b><span>My orders</span><span>My products</span><span>Profile</span></div><div><b>Contact</b><span>+92 315 8915792</span><span>Facebook · Instagram</span></div></div><div class="cp">© 2026 LiFlow. All rights reserved.</div></div></footer>
+</body></html>
